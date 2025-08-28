@@ -1,6 +1,7 @@
 import Footer from "./components/Footer"
 import MovieContent from "./components/MovieContent"
 import Navbar from "./components/Navbar"
+import ScrollToTop from "./components/ScrollToTop"
 
 function App() {
 
@@ -12,6 +13,7 @@ function App() {
       </main>
 
       <Footer />
+      <ScrollToTop />
     </div>
   )
 }
