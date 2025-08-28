@@ -16,6 +16,8 @@ const MovieContent = (props: Props) => {
 
         {/* Conditional Rendering */}
         {/* <MovieDetails /> */}
+
+
       </div>
     </>
   )
